@@ -3,7 +3,12 @@ Somnia offers a command to adjust a player's fatigue, or create overrides (curre
 
 ## Usage
 ### Fatigue
-`/somnia fatigue set <amount>` or `/somnia fatigue set <amount> <player>`
+`/somnia fatigue set <amount>` 
+or 
+`/somnia fatigue set <amount> <player>`
 
 ### Overrides
+Overrides let a player speed up the world even if not all players are asleep.
+**Important note: currently broken!!!**
+
 `/somnia override [<add|remove> <player>] [list]`

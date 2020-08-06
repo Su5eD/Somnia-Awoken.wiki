@@ -2,6 +2,8 @@
 Fatigue is a game mechanic added by Somnia, used to control the player's sleep. You can only sleep if you have enough fatigue (configurable).
 If it drops below the required amount while you're asleep, you won't wake up.
 
+Fatigue ranges from **0 to 100**.
+
 ## Side effects
 Getting too tired will apply negative effects to you. It's recommended to watch your fatigue regularly.
 

@@ -1,7 +1,7 @@
 # Configuration
 
 ## Fatigue
-- `displayFatigue` The corner in which the player's current fatigue is displayed. Accepted values: `tl` (top left), `tr` (top right), `bl` (bottom left), `br` (bottom right). Default: `br`
+- `displayFatigue` The corner in which the player's current fatigue is displayed. Accepted values: `tc` (top center), `tl` (top left), `tr` (top right), `bc` (bottom center), `bl` (bottom left), `br` (bottom right). Default: `br`
 
 - `fatigueRate` Your fatigue is incremented by this number every tick. Accepts: \<double>. Default: `0.00208`
 - `fatigueReplenishRate` Your fatigue is decreased by this number while you sleep (every tick). Accepts: \<double>. Default: `0.00833`

@@ -10,7 +10,7 @@
 
 ## Side effects
 *Here's a [potion ID list](https://minecraftbuildinginc.com/potion-effects-and-ids/) for reference*  
-*(example) Amplifier 1 of Poison gives Poison II*
+*(example) Amplifier 1 of Poison gives Poison II*  
 *Durations are in ticks*
 - `sideEffectStage1` Amount of fatigue required to enter the first side effect stage. Accepts: \<integer>. Default: `70`
 - `sideEffectStage1Potion` Potion effect ID of the first stage. Accepts: \<integer>. Default: `9`

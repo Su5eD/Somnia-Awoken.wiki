@@ -53,7 +53,7 @@
 - `enterSleepEnd` Accepts: \<integer> Default: `24000`
 - `enterSleepStart` Accepts: \<integer> Default: `0`
 
-^^ *Configs above pecify a period in which the player can enter sleep*
+^^ *Configs above specify a period in which the player can enter sleep*
 
 - `validSleepEnd` Accepts: \<integer> Default: `24000`
 - `validSleepStart` Accepts: \<integer> Default: `0`

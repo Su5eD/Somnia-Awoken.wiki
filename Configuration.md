@@ -47,7 +47,7 @@
 ## Performance
 - `disableCreatureSpawning` Disables mob spawning while you sleep. Accepts: \<boolean>. Default: `false`
 - `disableMoodSoundAndLightCheck` Disabled chunk light checking from being called every tick. Accepts: \<boolean>. Default: `false`
-- `disableRendering` disable rendering while you're asleep. Accepts: \<boolean>. Default: `false`
+- `disableRendering` Disable rendering while you're asleep. Accepts: \<boolean>. Default: `false`
 
 ## Timings
 - `enterSleepEnd` Accepts: \<integer> Default: `24000`

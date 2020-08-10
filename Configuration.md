@@ -43,6 +43,7 @@
 - `sleepWithArmor` Allows you to sleep while wearing armor. Accepts: `boolean`. Default: `false`
 - `somniaGui` Provides an enhances sleeping gui. Accepts: \<boolean>. Default: `true`
 - `vanillaBugFixes` Applies a very small FOV while sleeping, because a vanilla bug makes you face in a wrong direction when your bed doesn't face north. Accepts: \<boolean>. Default: `true`
+- `wakeTimeSelectItem` The item used to select wake time. Accepts: \<item registry name>. Default: `minecraft:clock`
 
 ## Performance
 - `disableCreatureSpawning` Disables mob spawning while you sleep. Accepts: \<boolean>. Default: `false`

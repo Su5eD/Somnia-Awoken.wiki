@@ -9,6 +9,5 @@ or
 
 ### Overrides
 Overrides let a player speed up the world even if not all players are asleep.
-**Important note: currently broken!!!**
 
 `/somnia override [<add|remove> <player>] [list]`

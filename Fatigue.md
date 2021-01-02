@@ -5,7 +5,7 @@ If it drops below the required amount while you're asleep, you won't wake up.
 Fatigue ranges from **0 to 100**.
 
 ## Display
-Fatigue is displayed on the screen, in the corner of your choice (bottom right by default). While the player's fatigue is updated every **tick**, the display is only updated every **5 seconds** (1 second is 20 ticks. Calculate it yourself).
+Fatigue is displayed on the screen, in the corner of your choice (bottom right by default). While the player's fatigue is updated every **tick**, the display is only updated every **5 seconds** (100 ticks).
 
 ## Side effects
 Getting too tired will apply negative effects to you. It's recommended to watch your fatigue regularly.

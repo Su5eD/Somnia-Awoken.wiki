@@ -15,3 +15,22 @@ Getting too tired will apply negative effects to you. It's recommended to watch 
 - 90 fatigue: Poison
 - 95+ fatigue: Slowness III
 
+## Reducing fatigue
+The most effective way to reduce fatigue is **sleeping**.  
+However, if you are away from home or missing a bed, you can dring coffee from various other mods to reduce fatigue. A list of supported coffees is below.
+
+| Item | Mod | Fatigue |
+| ---- | --- | ------- |
+| Black Coffee | Coffee Spawner | 10 |
+| White Coffee | Coffee Spawner | 10 |
+| Sweetened Coffee | Coffee Spawner | 15 |
+| Sweetened White Coffee | Coffee Spawner | 15 |
+| Cup of Coffee | Pam's HarvestCraft | 5 |
+| Coffee con Leche | Pam's HarvestCraft | 15 |
+| Espresso | Pam's HarvestCraft | 15 |
+| Instant Coffee | Coffee Workshop | 10 |
+| Instant Coffee (Cup) | Coffee Workshop | 10 |
+| Cup with Coffee | Actually Additions | 10 |
+| Cold Coffee | IndustrialCraft2 | 5 |
+| Coffee | IndustrialCraft2 | 10 |
+| Dark Coffee | IndustrialCraft2 | 15 |

@@ -8,7 +8,7 @@ Fatigue ranges from **0 to 100**.
 Fatigue is displayed on the screen, in the corner of your choice (bottom right by default). While the player's fatigue is updated every **tick**, the display is only updated every **5 seconds** (100 ticks).
 
 ## Side effects
-Getting too tired will apply negative effects to you. It's recommended to watch your fatigue regularly.
+It's recommended to keep an eye on your fatigue, as getting too tired will result in some debuffs. These debuff will be applied only once for a certain period of time when you enter a new side effect stage. The last side effect is permanent.
 
 - 70 fatigue: Nausea
 - 80 fatigue: Slowness II

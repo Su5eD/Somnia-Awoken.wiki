@@ -19,18 +19,33 @@ Getting too tired will apply negative effects to you. It's recommended to watch 
 The most effective way to reduce fatigue is **sleeping**.  
 However, if you are away from home or missing a bed, you can dring coffee from various other mods to reduce fatigue. A list of supported coffees is below.
 
-| Item | Mod | Fatigue |
-| ---- | --- | ------- |
+| Item | Mod | Fatigue | Note |
+| ---- | --- | ------- | ---- |
 | Black Coffee | Coffee Spawner | 10 |
 | White Coffee | Coffee Spawner | 10 |
 | Sweetened Coffee | Coffee Spawner | 15 |
 | Sweetened White Coffee | Coffee Spawner | 15 |
-| Cup of Coffee | Pam's HarvestCraft | 5 |
-| Coffee con Leche | Pam's HarvestCraft | 15 |
-| Espresso | Pam's HarvestCraft | 15 |
-| Instant Coffee | Coffee Workshop | 10 |
-| Instant Coffee (Cup) | Coffee Workshop | 10 |
-| Cup with Coffee | Actually Additions | 10 |
-| Cold Coffee | IndustrialCraft2 | 5 |
-| Coffee | IndustrialCraft2 | 10 |
-| Dark Coffee | IndustrialCraft2 | 15 |
+| Coffee | Coffee Mod | 15 | 1.16 only
+| Espresso | Coffee Mod | 15 | 1.16 only
+| Latte | Coffee Mod | 15 | 1.16 only
+| Caramel Macchiato | Coffee Mod | 10 | 1.16 only
+| Mocha | Coffee Mod | 10 | 1.16 only
+| Frappe | Coffee Mod | 10 | 1.16 only
+| Cocoa Drink | Coffee Mod | 5 | 1.16 only
+| Cup of Coffee | Pam's HarvestCraft | 5 | 1.12 only |
+| Coffee con Leche | Pam's HarvestCraft | 15 | 1.12 only |
+| Espresso | Pam's HarvestCraft | 15 | 1.12 only |
+| Instant Coffee | Coffee Workshop | 10 | 1.12 only |
+| Instant Coffee (Cup) | Coffee Workshop | 10 | 1.12 only |
+| Cup with Coffee | Actually Additions | 10 | 1.12 only |
+| Cold Coffee | IndustrialCraft2 | 5 | 1.12 only |
+| Coffee | IndustrialCraft2 | 10 | 1.12 only |
+| Dark Coffee | IndustrialCraft2 | 15 | 1.12 only |
+
+Links to the mentioned mods:
+- [Coffee Spawner](https://www.curseforge.com/minecraft/mc-mods/coffee-spawner)
+- [Coffee Mod](https://www.curseforge.com/minecraft/mc-mods/coffee-mod)
+- [Pam's HarvestCraft](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft)
+- [Coffee Workshop](https://www.curseforge.com/minecraft/mc-mods/coffee-workshop)
+- [Actually Additions](https://www.curseforge.com/minecraft/mc-mods/actually-additions)
+- [IndustrialCraft2](https://www.curseforge.com/minecraft/mc-mods/industrial-craft)

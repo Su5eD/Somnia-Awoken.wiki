@@ -1,5 +1,4 @@
 ## Overview
-### [Somnia Core](Somnia-Core)
 ### [Configuration](Configuration)
 
 ## Concepts

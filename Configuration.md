@@ -42,12 +42,10 @@
 - `muteSoundWhenSleeping` Deafens you while you're asleep. Mob sounds are confusing with the world sped up. Accepts: \<boolean>. Default: `false`
 - `sleepWithArmor` Allows you to sleep while wearing armor. Accepts: `boolean`. Default: `false`
 - `somniaGui` Provides an enhances sleeping gui. Accepts: \<boolean>. Default: `true`
-- `vanillaBugFixes` Applies a very small FOV while sleeping, because a vanilla bug makes you face in a wrong direction when your bed doesn't face north. Accepts: \<boolean>. Default: `true`
-- `wakeTimeSelectItem` The item used to select wake time. Accepts: \<item registry name>. Default: `minecraft:clock`
+- `wakeTimeSelectItem` The item used to select wake time. Accepts: \<Resource Location>. Default: `minecraft:clock`
 
 ## Performance
 - `disableCreatureSpawning` Disables mob spawning while you sleep. Accepts: \<boolean>. Default: `false`
-- `disableMoodSoundAndLightCheck` Disabled chunk light checking from being called every tick. Accepts: \<boolean>. Default: `false`
 - `disableRendering` Disable rendering while you're asleep. Accepts: \<boolean>. Default: `false`
 
 ## Timings

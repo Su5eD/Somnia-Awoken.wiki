@@ -1,5 +1,5 @@
 # In-game command
-Somnia offers a command to adjust a player's fatigue, or create overrides (currently broken).
+Somnia offers a command to adjust a player's fatigue, or create overrides.
 
 ## Usage
 ### Fatigue

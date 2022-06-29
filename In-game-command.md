@@ -1,4 +1,3 @@
-# In-game command
 Somnia offers a command to adjust a player's fatigue, or create overrides.
 
 ## Usage

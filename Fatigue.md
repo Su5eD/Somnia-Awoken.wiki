@@ -1,11 +1,10 @@
 # Fatigue
-Fatigue is a game mechanic added by Somnia, used to control the player's sleep. You can only sleep if you have enough fatigue (configurable).
-If it drops below the required amount while you're asleep, you won't wake up.
+Fatigue is a game mechanic used to control the player's sleep. You can only sleep if you have enough fatigue. However, if it drops below the required amount while you're asleep, you won't wake up.
 
 Fatigue ranges from **0 to 100**.
 
 ## Display
-Fatigue is displayed on the screen, in the corner of your choice (bottom right by default). While the player's fatigue is updated every **tick**, the display is only updated every **5 seconds** (100 ticks).
+Fatigue is displayed on screen as an overlay. While the player's fatigue is updated every **tick**, the display is only updated every **5 seconds** (100 ticks).
 
 ## Side effects
 It's recommended to keep an eye on your fatigue, as getting too tired will result in some debuffs. These debuff will be applied only once for a certain period of time when you enter a new side effect stage. The last side effect is permanent.
